@@ -144,3 +144,13 @@ netscan/cvedb.py        offline CVE matching    netscan/risk.py         scoring
 netscan/nvd.py          NVD online lookup       netscan/report.py       text/JSON/CSV/grep/diff
 netscan/engine.py       orchestration           netscan/cli.py          command line
 ```
+## NetScan in Action
+
+### Network Scanning
+![Network Scan](demo/Screenshot%20From%202026-11-28%2013-15-41.png)
+
+### Service Detection & Analysis
+![Service Detection](demo/Screenshot%20From%202026-11-28%2013-16-36.png)
+
+### Risk Assessment & Findings
+![Risk Assessment](demo/Screenshot%20From%202026-11-28%2013-17-05.png)
