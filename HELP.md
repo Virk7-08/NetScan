@@ -1,4 +1,4 @@
-# netscan manual
+# NetScan manual
 
 ```
 netscan [options] <target> [<target> ...]
