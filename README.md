@@ -1,4 +1,4 @@
-# netscan
+# NetScan
 
 ```
   _   _      _   ____
